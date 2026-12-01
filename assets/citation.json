@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-11-30T04:58:05.692Z",
+  "updated_at": "2026-12-01T12:52:01.638Z",
   "source_chain": [
     "openalex(doi)",
     "crossref(doi)",
     "opencitations(doi)",
     "policy=perDOI:max, perItem:sum, floor=prev"
   ],
-  "total": 682,
+  "total": 683,
   "items": [
     {
       "title": "Computational Safety Design of Thermal Management System of Li-Ion Battery Modules",
@@ -47,7 +47,7 @@
       "_debug_counts": {
         "10.1016/j.applthermaleng.2024.123518": {
           "openalex_count": 8,
-          "openalex_updated": "2026-11-24T14:10:38.155754",
+          "openalex_updated": "2026-11-30T10:53:49.223530",
           "crossref_count": 5,
           "opencitations_count": null
         }
@@ -92,7 +92,7 @@
       "_debug_counts": {
         "10.1016/j.jpowsour.2021.229496": {
           "openalex_count": 228,
-          "openalex_updated": "2026-11-29T10:15:13.290424",
+          "openalex_updated": "2026-12-01T09:48:08.866793",
           "crossref_count": 202,
           "opencitations_count": null
         }
@@ -121,23 +121,23 @@
       ],
       "_debug_counts": {
         "10.1016/j.etran.2020.100065": {
-          "openalex_count": 76,
-          "openalex_updated": "2026-11-25T09:40:18.809321",
-          "crossref_count": 66,
+          "openalex_count": 77,
+          "openalex_updated": "2026-12-01T09:48:08.866793",
+          "crossref_count": 67,
           "opencitations_count": null
         }
       }
     },
     {
       "title": "Two-dimensional modeling for physical processes in direct flame fuel cells",
-      "citations": 2,
+      "citations": 3,
       "_dois": [
         "10.1016/j.ijhydene.2018.12.169"
       ],
       "_debug_counts": {
         "10.1016/j.ijhydene.2018.12.169": {
-          "openalex_count": 2,
-          "openalex_updated": "2026-11-25T09:40:18.809321",
+          "openalex_count": 3,
+          "openalex_updated": "2026-12-01T09:48:08.866793",
           "crossref_count": 2,
           "opencitations_count": null
         }
