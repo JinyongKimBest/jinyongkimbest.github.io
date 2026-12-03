@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T19:01:25.707Z",
+  "updated_at": "2026-12-03T22:43:07.871Z",
   "source_chain": [
     "openalex(doi)",
     "crossref(doi)",
@@ -92,7 +92,7 @@
       "_debug_counts": {
         "10.1016/j.jpowsour.2021.229496": {
           "openalex_count": 228,
-          "openalex_updated": "2026-12-01T09:48:08.866793",
+          "openalex_updated": "2026-12-03T09:09:56.398399",
           "crossref_count": 202,
           "opencitations_count": null
         }
@@ -182,7 +182,7 @@
       "_debug_counts": {
         "10.1016/j.jpowsour.2017.09.003": {
           "openalex_count": 204,
-          "openalex_updated": "2026-11-27T09:11:17.138145",
+          "openalex_updated": "2026-12-03T09:09:56.398399",
           "crossref_count": 200,
           "opencitations_count": null
         }
