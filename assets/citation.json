@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-07T05:01:42.609Z",
+  "updated_at": "2026-12-08T08:56:22.485Z",
   "source_chain": [
     "openalex(doi)",
     "crossref(doi)",
     "opencitations(doi)",
     "policy=perDOI:max, perItem:sum, floor=prev"
   ],
-  "total": 684,
+  "total": 685,
   "items": [
     {
       "title": "Computational Safety Design of Thermal Management System of Li-Ion Battery Modules",
-      "citations": 0,
+      "citations": 1,
       "_dois": [
         "10.1149/1945-7111/ae1ab5"
       ],
@@ -18,7 +18,7 @@
         "10.1149/1945-7111/ae1ab5": {
           "openalex_count": 0,
           "openalex_updated": "2026-11-24T14:10:38.155754",
-          "crossref_count": 0,
+          "crossref_count": 1,
           "opencitations_count": null
         }
       }
@@ -78,7 +78,7 @@
         "10.1149/1945-7111/ac9ee4": {
           "openalex_count": 26,
           "openalex_updated": "2026-12-05T11:01:43.913822",
-          "crossref_count": 23,
+          "crossref_count": 24,
           "opencitations_count": null
         }
       }
