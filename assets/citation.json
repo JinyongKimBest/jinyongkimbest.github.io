@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-13T10:41:30.843Z",
+  "updated_at": "2026-12-14T11:26:16.344Z",
   "source_chain": [
     "openalex(doi)",
     "crossref(doi)",
     "opencitations(doi)",
     "policy=perDOI:max, perItem:sum, floor=prev"
   ],
-  "total": 690,
+  "total": 691,
   "items": [
     {
       "title": "Computational Safety Design of Thermal Management System of Li-Ion Battery Modules",
@@ -70,14 +70,14 @@
     },
     {
       "title": "A Comprehensive Numerical and Experimental Study for the Passive Thermal Management in Battery Modules and Packs",
-      "citations": 27,
+      "citations": 28,
       "_dois": [
         "10.1149/1945-7111/ac9ee4"
       ],
       "_debug_counts": {
         "10.1149/1945-7111/ac9ee4": {
-          "openalex_count": 27,
-          "openalex_updated": "2026-12-09T08:50:49.936800",
+          "openalex_count": 28,
+          "openalex_updated": "2026-12-14T07:07:11.269271",
           "crossref_count": 24,
           "opencitations_count": null
         }
