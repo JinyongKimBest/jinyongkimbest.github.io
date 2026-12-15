@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T11:26:16.344Z",
+  "updated_at": "2026-12-15T17:29:25.057Z",
   "source_chain": [
     "openalex(doi)",
     "crossref(doi)",
@@ -91,9 +91,9 @@
       ],
       "_debug_counts": {
         "10.1016/j.jpowsour.2021.229496": {
-          "openalex_count": 228,
-          "openalex_updated": "2026-12-12T07:42:16.572039",
-          "crossref_count": 204,
+          "openalex_count": 229,
+          "openalex_updated": "2026-12-15T07:48:57.085620",
+          "crossref_count": 205,
           "opencitations_count": null
         }
       }
