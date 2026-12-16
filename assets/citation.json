@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T17:29:25.057Z",
+  "updated_at": "2026-12-16T10:30:52.730Z",
   "source_chain": [
     "openalex(doi)",
     "crossref(doi)",
@@ -152,7 +152,7 @@
       "_debug_counts": {
         "10.1016/j.enconman.2018.09.077": {
           "openalex_count": 43,
-          "openalex_updated": "2026-12-10T08:27:13.731797",
+          "openalex_updated": "2026-12-16T07:09:27.436939",
           "crossref_count": 42,
           "opencitations_count": null
         }
